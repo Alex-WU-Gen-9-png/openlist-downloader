@@ -136,3 +136,7 @@ python3 openlist_search.py \
 - `raw_url` 是站点生成的临时签名链接，可能在一段时间后失效；失效后重新运行 `--links` 或下载命令即可获取新链接。
 - 不要把带有 `sign`、`token` 或类似参数的临时链接提交到 Git 仓库或公开分享。
 - 请只搜索和下载你有权访问、保存和使用的资源，并遵守站点规则及适用法律。
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
